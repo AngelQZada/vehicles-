@@ -1,2 +1,2 @@
 # vehicles-
-Proyecto Sprint 7
+En este proyecto se lee un dataframe con informacion de los vehiculos vendidos en estados unidos y con la ayuda de la aplicacion, se despliega una pagina en la cual se puede generar un histograma y un grafico de dispersion.
